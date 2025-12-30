@@ -24,6 +24,8 @@ public class GetAllAppointmentsQueryHandler : IRequestHandler<GetAllAppointments
             .Select(b => new GetAllAppointmentsQueryResponse
             {
                 Id = b.Id,
+                Status = b.Status,
+                AppointmentDate = b.AppointmentDate,
                 BarberEmail = b.BarberEmail,
                 CustomerEmail = b.CustomerEmail,
                 ServiceName = b.ServiceName

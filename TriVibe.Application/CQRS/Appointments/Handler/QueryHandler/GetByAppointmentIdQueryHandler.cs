@@ -20,6 +20,8 @@ public class GetByAppointmentIdQueryHandler : IRequestHandler<GetByAppointmentId
         var response = new GetByAppointmentIdQueryResponse
         {
             Id = app.Id,
+            AppointmentDate = app.AppointmentDate,
+            Status = app.Status,
             BarberEmail = app.BarberEmail,
             CustomerEmail = app.CustomerEmail,
             ServiceName = app.ServiceName
