@@ -19,6 +19,8 @@ public class AddAppointmentCommandHandler : IRequestHandler<AddAppointmentComman
     {
         var app = new Appointment
         {
+            AppointmentDate = request.AppointmentDate,
+            Status = request.Status,
             BarberEmail = request.BarberEmail,
             CustomerEmail = request.CustomerEmail,
             ServiceName = request.ServiceName

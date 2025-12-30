@@ -24,6 +24,8 @@ public class GetByCustomerEmailQueryHandler : IRequestHandler<GetByCustomerEmail
             .Select(b => new GetByCustomerEmailQueryResponse
             {
                 Id = b.Id,
+                AppointmentDate = b.AppointmentDate,
+                Status = b.Status,
                 BarberEmail = b.BarberEmail,
                 ServiceName = b.ServiceName
             })

@@ -92,6 +92,9 @@ namespace TriVibe.DAL.SqlServer.Migrations
                         .ValueGeneratedOnAdd()
                         .HasColumnType("uniqueidentifier");
 
+                    b.Property<DateTime>("AppointmentDate")
+                        .HasColumnType("datetime2");
+
                     b.Property<string>("BarberEmail")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
@@ -112,6 +115,9 @@ namespace TriVibe.DAL.SqlServer.Migrations
                     b.Property<string>("ServiceName")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("Status")
+                        .HasColumnType("int");
 
                     b.Property<DateTime?>("UpdatedDate")
                         .HasColumnType("datetime2");
